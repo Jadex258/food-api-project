@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>What's for dinner? | Food Search & Favorites</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-brand">
+            <i class="fa-solid fa-utensils"></i> What's for dinner?
+        </div>
+        <div class="nav-links">
+            <button id="tab-search" class="nav-btn active">Search Food</button>
+            <button id="tab-favorites" class="nav-btn">My Favorites</button>
+        </div>
+    </nav>
+
+    <main class="container">
+        <section id="view-search" class="view-section active">
+            <div class="search-header">
+                <h1>Hungry but undecided?</h1>
+                <p>Let's fix that. Browse delicious recipes and bookmark the ones you love!</p>
+                <div class="search-box">
+                    <input type="text" id="search-input" placeholder="e.g., Pasta, Chicken, Burger...">
+                    <button id="search-btn"><i class="fa-solid fa-magnifying-glass"></i> Search</button>
+                </div>
+            </div>
+            
+              <h2 id="suggested-title" class="section-title hidden" style="text-align: center; border: none; margin-bottom: 2rem;">Suggested For You</h2>
+            <div id="loading" class="hidden">
+                <div class="spinner"></div>
+                <p>Cooking up results...</p>
+            </div>
+        
+            <div id="search-results" class="meal-grid"></div>
+        </section>
+
+        <section id="view-favorites" class="view-section">
+            <div class="search-header">
+                <h1>My Saved Favorites</h1>
+                <p>Your personal cookbook of saved meals.</p>
+            </div>
+            <div id="favorites-grid" class="meal-grid"></div>
+        </section>
+
+    </main> 
+    <footer class="site-footer">
+        <p>Created by: <strong>Jade Micha M. Cayangho</strong></p>
+        <p>Powered by: <a href="https://www.themealdb.com/api.php" target="_blank" rel="noopener noreferrer">TheMealDB API</a></p>
+    </footer>
+
+    <div id="recipe-modal" class="modal hidden">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <div id="modal-body">
+                </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
